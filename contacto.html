@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <header>
+        <div class="container">
+            <h1>Joss Motos> <img src="imgg/pngtree-flying-skull-with-pistons-for-motorcycle-club-logo-png-image_2136737.jpg" alt="" width="15%">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="empresa.html">Empresa</a></li>
+                        <li><a href="producto.html">Servicio</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+        </div>
+    </header>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= <section id=" contacto " class="container ">
+            <h2>Contáctanos</h2>
+            <form action="# " method="post ">
+                <label for="nombre ">Nombre</label>
+                <input type="text " id="nombre " name="nombre " required>
+
+                <label for="email ">Email</label>
+                <input type="email " id="email " name="email " required>
+
+                <label for="telefono ">Teléfono</label>
+                <input type="tel " id="telefono " name="telefono " required>
+
+                <label for="mensaje ">Mensaje</label>
+                <textarea id="mensaje " name="mensaje " required></textarea>
+
+                <button type="submit ">Enviar</button>
+            </form>
+        </section>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+
+</html>
+<style>
+    /* --- ESTILOS GENERALES --- */
+    
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        color: #333;
+        line-height: 1.6;
+    }
+    
+    .container {
+        margin: auto;
+        overflow: hidden;
+        padding: 20px 0;
+    }
+    
+    h1,
+    h2,
+    h3 {
+        color: #555;
+        text-align: center;
+    }
+    
+    a {
+        text-decoration: none;
+        color: #ff5722;
+    }
+    /* --- NAVEGACIÓN --- */
+    
+    header {
+        background: #333;
+        color: #fff;
+        padding-top: 30px;
+        min-height: 70px;
+        border-bottom: #ff5722 3px solid;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+    
+    header h1 {
+        color: #fff;
+        margin: 0;
+        padding: 0;
+        float: left;
+    }
+    
+    header nav {
+        float: right;
+    }
+    
+    header ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+    
+    header li {
+        display: inline;
+        padding: 0 20px 0 20px;
+    }
+    
+    header a {
+        color: #fff;
+        text-transform: uppercase;
+        font-size: 16px;
+    }
+    /* --- SECCIÓN HERO --- */
+    
+    #hero {
+        background: url('https://via.placeholder.com/1500x800.png?text=Moto+Joss') no-repeat center center/cover;
+        height: 600px;
+        color: #fff;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    #hero h2 {
+        font-size: 4em;
+        margin: 0;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    }
+    
+    #hero p {
+        font-size: 1.5em;
+        margin-top: 10px;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    }
+    
+    .cta-button {
+        background-color: #ff5722;
+        color: #fff;
+        padding: 15px 30px;
+        text-transform: uppercase;
+        font-weight: bold;
+        border-radius: 5px;
+        margin-top: 20px;
+        transition: background-color 0.3s ease;
+    }
+    
+    .cta-button:hover {
+        background-color: #e64a19;
+    }
+    /* --- SECCIONES DE CONTENIDO (TABLES) --- */
+    
+    section {
+        padding: 40px 0;
+    }
+    
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        background-color: #fff;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    
+    th,
+    td {
+        padding: 20px;
+        border: 1px solid #ddd;
+        text-align: left;
+    }
+    
+    th {
+        background-color: #f2f2f2;
+        color: #333;
+    }
+    
+    table img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+    /* Estilos específicos para la tabla de productos */
+    
+    .products-table td {
+        text-align: center;
+    }
+    
+    .products-table .product-image {
+        max-height: 200px;
+        /* Para mantener un tamaño uniforme */
+        object-fit: cover;
+    }
+    
+    .whatsapp-button {
+        background-color: #25d366;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 5px;
+        font-weight: bold;
+        display: inline-block;
+        margin-top: 10px;
+    }
+    
+    .whatsapp-button:hover {
+        background-color: #128c7e;
+    }
+    /* --- GALERÍA DE FOTOS --- */
+    
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        margin-top: 20px;
+    }
+    
+    .gallery-grid img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 5px;
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease;
+    }
+    
+    .gallery-grid img:hover {
+        transform: scale(1.05);
+    }
+    /* --- FORMULARIO DE CONTACTO --- */
+    
+    form {
+        background: #fff;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        max-width: 600px;
+        margin: 20px auto;
+    }
+    
+    form label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+    }
+    
+    form input[type="text"],
+    form input[type="email"],
+    form input[type="tel"],
+    form textarea {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    
+    form textarea {
+        resize: vertical;
+        height: 150px;
+    }
+    
+    form button {
+        display: block;
+        width: 100%;
+        padding: 15px;
+        background-color: #333;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 18px;
+        transition: background-color 0.3s ease;
+    }
+    
+    form button:hover {
+        background-color: #555;
+    }
+    /* --- PIE DE PÁGINA --- */
+    
+    footer {
+        background: #333;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+    }
+</style>
